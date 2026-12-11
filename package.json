@@ -1,0 +1,27 @@
+{
+  "name": "digimon-world-3-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A community wiki for Digimon World 3 (Digimon World 2003) built with Next.js and Tailwind CSS.",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "serve out -l 3000",
+    "prepare-data": "node scripts/prepare-data.mjs",
+    "download-images": "bash scripts/download-images.sh"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "16.5.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "serve": "^14.2.5",
+    "tailwindcss": "3.4.19"
+  }
+}

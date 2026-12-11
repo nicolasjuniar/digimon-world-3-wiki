@@ -1,0 +1,12 @@
+{
+  "name": "Digimon World 3 Wiki",
+  "short_name": "DW3 Wiki",
+  "description": "The complete guide to Digimon World 3 / Digimon World 2003.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070d17",
+  "theme_color": "#070d17",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
